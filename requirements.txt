@@ -1,0 +1,9 @@
+groq
+requests
+python-dotenv
+Pillow
+rapidfuzz
+pymupdf
+streamlit
+streamlit-aggrid
+openpyxl
